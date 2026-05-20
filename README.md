@@ -1,3 +1,20 @@
+> **EO Forum · 20 May 2026 · Welcome.**
+>
+> If you scanned the QR code at the retreat, this is the take-home repo. Five things to do:
+>
+> 1. **Read the five handouts** — they map to today's session:
+>    - [Entrepreneur AI Vault](docs/entrepreneur-ai-vault-handout.md) — the 8-folder structure and how to keep it alive.
+>    - [Common Automation Patterns](docs/case-patterns.md) — the 5 shapes every entrepreneur's first AI automation maps to.
+>    - [Prompting Cheat Sheet](docs/prompting-cheat-sheet.md) — CCCV memory hook, reusable brief template, improvement loop, maturity ladder.
+>    - [Context Pack Template](docs/context-pack-template.md) — paste it into Claude Projects or ChatGPT custom instructions and edit.
+>    - [Automation Candidate Worksheet](docs/automation-candidate-worksheet.md) — the nine questions Dirk collects at 03:00.
+> 2. **Clone the repo and build your starter vault** — copy `templates/vault/` to your own folder. Fill in `02-Personal/Who-I-Am.md` and `03-Company/Company-Overview.md` first. Everything else can wait.
+> 3. **Pick one scheduled task from `routines/`** — the Daily Brief is the easiest first. Run it manually once before you schedule it.
+> 4. **Hand Dirk your worksheet by 03:00** — each idea is classified within 5 business days: self-serve prompt fix, Claude scheduled task, light prototype, or production project.
+> 5. **For a 1:1 follow-up** — email dirk@nxgn.co.za or message via WhatsApp.
+
+---
+
 # AI Skills for Entrepreneur Operating Systems
 
 This repository is a public, sanitized toolkit for helping entrepreneurs build a practical AI operating system around their own context.
@@ -96,4 +113,3 @@ When using it with Claude:
 ## License
 
 MIT. Use, adapt, and share.
-
